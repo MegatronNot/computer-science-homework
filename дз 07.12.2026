@@ -1,1 +1,40 @@
 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Кнопка подписки</title>
+  <style>
+    /* Исходный стиль кнопки */
+    #subBtn {
+      background-color: #ff0000; /* Красный цвет */
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* Стиль после нажатия (когда кнопка неактивна) */
+    #subBtn:disabled {
+      background-color: #808080; /* Серый цвет */
+      cursor: not-allowed;
+    }
+  </style>
+</head>
+<body>
+
+  <button id="subBtn">Подписаться</button>
+
+  <script>
+    const button = document.getElementById('subBtn');
+
+    button.addEventListener('click', function() {
+      button.textContent = 'Вы подписались'; // Меняем текст
+      button.disabled = true;                // Делаем кнопку неактивной (сработает стиль :disabled)
+    });
+  </script>
+
+</body>
+</html>
